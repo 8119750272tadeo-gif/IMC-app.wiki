@@ -46,8 +46,8 @@ Tablas:
 
 - usuarios
 - mediciones_imc!
-<img width="1365" height="723" alt="Captura de pantalla 2026-03-11 195453" src="https://github.com/user-attachments/assets/0e4fe94e-e9aa-42d2-abe3-57a1844c126d" />
-<img width="1362" height="728" alt="Captura de pantalla 2026-03-11 200840" src="https://github.com/user-attachments/assets/f8978a0a-0143-4ee3-8aab-9b1b91b547d4" />
-<img width="1360" height="728" alt="Captura de pantalla 2026-03-11 200952" src="https://github.com/user-attachments/assets/d4322529-e4d4-4e01-bca6-c317b8b90b89" />
-<img width="1361" height="681" alt="Captura de pantalla 2026-03-12 002805" src="https://github.com/user-attachments/assets/a47056f2-fecd-4356-9373-5a9f82447e74" />
+
+
+<img width="303" height="560" alt="Captura de pantalla 2026-03-11 233208" src="https://github.com/user-attachments/assets/31fca141-c16b-4f87-a698-2252953abc97" />
+<img width="326" height="525" alt="Captura de pantalla 2026-03-11 233216" src="https://github.com/user-attachments/assets/540f8cee-dca5-4bf9-899d-00a9dff95801" />
 
